@@ -1,6 +1,6 @@
 # 👋 Bonjour, je suis Yoann Le Gléau
 
-**Ingénieur Informatique (Master SAIM)** — passionné par l'architecture logicielle, les systèmes auto-hébergés, l'IA locale et la cartographie/SIG.
+**Ingénieur Informatique** — passionné par l'architecture logicielle, les systèmes auto-hébergés, l'IA locale et la cartographie/SIG.
 
 ---
 
